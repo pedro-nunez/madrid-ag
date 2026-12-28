@@ -294,6 +294,66 @@
   seminar: "Seminario de Álgebra, Geometría y Topología"
   seminar_url: "https://eventos.ucm.es/117927/detail/seminario-de-algebra-geometria-y-topologia.html"
 
+- title: "Computing analytic ranks of elliptic curves via higher logarithmic derivatives"
+  speaker: "Javier Aguilera Villegas"
+  category: talk
+  institution: "Universidad Autónoma de Madrid"
+  institution_abbreviated: "UAM"
+  start: 2026-12-10
+  seminar: "Number Theory Seminar"
+  seminar_url: "https://www.icmat.es/events/seminars/list/?tipo=teoria_numeros"
+  url: "https://www.icmat.es/events/seminars/seminar-landing/?ID=3106"
+
+- title: "A gentle introduction to canonical Kähler metrics"
+  speaker: "Pietro Ciusa"
+  category: talk
+  institution: "Universidad Autónoma de Madrid"
+  institution_abbreviated: "UAM"
+  start: 2026-12-10
+  seminar: "Joint Mathematics Junior Colloquium"
+  seminar_url: "https://www.icmat.es/events/colloquium-junior-icmat-uam-uc3m-ucm/"
+  url: "https://www.icmat.es/events/colloquiums/colloquium-landing/?ID=3116"
+
+- title: "Asymptotic expansion of the Bergman kernel for transcendental Kähler classes and applications."
+  speaker: "Julien Keller"
+  category: talk
+  institution: "Instituto de Ciencias Matemáticas"
+  institution_abbreviated: "ICMAT"
+  start: 2026-12-16
+  seminar: "Hitchin-Ngô Lab Seminar"
+  seminar_url: "https://www.icmat.es/RT/2026/HNLTT/seminar.php"
+  url: "https://www.icmat.es/events/seminars/seminar-landing/?ID=3096"
+
+- title: "Constructing Bridgeland stability conditions"
+  speaker: "Leonardo Roa"
+  category: talk
+  institution: "Instituto de Ciencias Matemáticas"
+  institution_abbreviated: "ICMAT"
+  start: 2026-12-16
+  seminar: "Hitchin-Ngô Lab Seminar"
+  seminar_url: "https://www.icmat.es/RT/2026/HNLTT/seminar.php"
+  url: "https://www.icmat.es/events/seminars/seminar-landing/?ID=3097"
+
+- title: "Mirror Symmetry: la geometría detrás de la Teoría de Cuerdas"
+  speaker: "Alejandro Calleja Arroyo"
+  category: talk
+  institution: "Instituto de Ciencias Matemáticas"
+  institution_abbreviated: "ICMAT"
+  start: 2026-12-17
+  seminar: "Joint Mathematics Junior Colloquium"
+  seminar_url: "https://www.icmat.es/events/colloquium-junior-icmat-uam-uc3m-ucm/"
+  url: "https://www.icmat.es/events/colloquiums/colloquium-landing/?ID=3119"
+
+- title: "Rational quadrilaterals and tetrahedra from the 19th to the 20th century"
+  speaker: "Norbert Schappacher"
+  category: talk
+  institution: "Universidad Autónoma de Madrid"
+  institution_abbreviated: "UAM"
+  start: 2027-01-21
+  seminar: "Number Theory Seminar"
+  seminar_url: "https://www.icmat.es/events/seminars/list/?tipo=teoria_numeros&valor=2027"
+  url: "https://www.icmat.es/events/seminars/seminar-landing/?ID=3112"
+
 - title: "El trabajo de John Nash en Topología Diferencial/ Geometría Algebraica"
   speaker: "Jesús María Ruiz Sancho y María Pe Pereira"
   category: talk
